@@ -4,9 +4,8 @@
 # 避免登录与 API 会话分裂到不同出口 IP，且不波及 Facebook / Instagram 主站。
 #
 # 行为：classical，format: text
-
+DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,metaaivm.com
-DOMAIN,hatch-api.meta.ai
 DOMAIN,auth.meta.com
 DOMAIN,meta.graph.meta.com
